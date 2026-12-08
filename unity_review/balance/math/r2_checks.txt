@@ -1,0 +1,61 @@
+## v2 summary (k sensitivity, gear lag)
+| k | gear lag | Lv1-100 h | A/B/C h | min T_s mix (s) | min T_s top (s) | max s/kill | gold total |
+|---|---|---|---|---|---|---|---|
+| 1 | 0 | 27.8 | 11.6/9.1/7.2 | 79 | 56 | 7.0 | 16,288,009 |
+| 1 | 5 | 39.1 | 16.7/12.6/9.8 | 69 | 56 | 9.9 | 16,288,009 |
+| 2 | 0 | 27.8 | 11.6/9.1/7.2 | 39 | 28 | 7.0 | 16,288,009 |
+| 2 | 5 | 39.1 | 16.7/12.6/9.8 | 35 | 28 | 9.9 | 16,288,009 |
+| 2.36 | 0 | 27.8 | 11.6/9.1/7.2 | 33 | 24 | 7.0 | 16,288,009 |
+| 2.36 | 5 | 39.1 | 16.7/12.6/9.8 | 29 | 24 | 9.9 | 16,288,009 |
+| 3 | 0 | 27.8 | 11.6/9.1/7.2 | 26 | 19 | 7.0 | 16,288,009 |
+| 3 | 5 | 39.1 | 16.7/12.6/9.8 | 23 | 19 | 9.9 | 16,288,009 |
+
+## v2 per level (k=2.36)
+| Lv | zone | s/kill | kills/h | XP/h | gold/h | T_s mix | T_s top | h this lv | potion price | price / gold-per-min |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | A | 4.28 | 841 | 4,594 | 9,676 | 39 | 39 | 0.01 | 59 | 0.37 |
+| 10 | A | 2.84 | 1266 | 9,945 | 21,504 | 51 | 28 | 0.30 | 232 | 0.65 |
+| 20 | A | 1.73 | 2087 | 26,919 | 53,538 | 72 | 32 | 0.45 | 500 | 0.56 |
+| 28 | A | 1.34 | 2680 | 34,571 | 68,758 | 102 | 52 | 0.68 | 758 | 0.66 |
+| 29 | B | 5.33 | 676 | 54,726 | 60,990 | 33 | 30 | 0.46 | 793 | 0.78 |
+| 40 | B | 2.78 | 1293 | 165,415 | 166,964 | 48 | 36 | 0.29 | 1,207 | 0.43 |
+| 56 | B | 1.70 | 2117 | 422,867 | 400,383 | 80 | 49 | 0.22 | 1,906 | 0.29 |
+| 57 | C | 6.95 | 518 | 483,388 | 345,441 | 34 | 31 | 0.20 | 1,953 | 0.34 |
+| 70 | C | 3.38 | 1065 | 1,329,397 | 1,009,782 | 58 | 40 | 0.11 | 2,598 | 0.15 |
+| 85 | C | 1.80 | 2002 | 3,163,315 | 2,674,376 | 110 | 56 | 0.14 | 3,415 | 0.08 |
+| 99 | C | 1.10 | 3000 | 4,740,825 | 4,008,058 | 215 | 104 | 0.26 | 4,242 | 0.06 |
+
+## zone incentive: XP/h if staying in lower zone vs moving (k=2.36)
+- Lv29: stay A 34,689/h vs move 54,726/h -> x1.58
+- Lv57: stay B 423,131/h vs move 483,388/h -> x1.14
+
+## bosses (appropriate gear +0 / +10, k=1, 3 potions)
+- t19 at Lv60 +0: TTK 90s, survive 51s no pot / 128s with 3 pots
+- t19 at Lv60 +10: TTK 76s, survive 56s no pot / 139s with 3 pots
+- t20 at Lv85 +0: TTK 90s, survive 50s no pot / 125s with 3 pots
+- t20 at Lv85 +10: TTK 76s, survive 59s no pot / 147s with 3 pots
+- t21 at Lv100 +0: TTK 146s, survive 69s no pot / 172s with 3 pots
+- t21 at Lv100 +10: TTK 123s, survive 80s no pot / 199s with 3 pots
+
+## enhance stones (v2 succ/destroy), per L100 item
+- +10: E[stones] 3,608, E[attempts] 21, P(run) 1
+- +11: E[stones] 6,131, E[attempts] 28, P(run) 1
+- +12: E[stones] 10,615, E[attempts] 38, P(run) 1
+- +15: E[stones] 80,504, E[attempts] 181, P(run) 1
+- +20: E[stones] 4,410,285, E[attempts] 9,179, P(run) 0.0303
+- +25: E[stones] 9,030,236,285, E[attempts] 18,778,327, P(run) 1.48e-05
+- kills Lv90-99: 5,711; stones for 3 items to +11 = 18,394; amount per drop at L90-100 ~ 19-21 -> needed drop prob ~ 0.161 per kill (C unique)
+
+## stats r1 set P re-computed in closed form
+- P (cap 20): 7.6h, A/B/C 3.1/2.4/2.1, min T_s mix 18.6s, top 9.4s, max s/kill 66.3
+  - Lv1 A: T_s 18.6s, s/kill 8.8
+  - Lv29 B: T_s 33.0s, s/kill 18.9
+  - Lv57 C: T_s 22.5s, s/kill 66.3
+  - Lv80 C: T_s 92.1s, s/kill 13.4
+  - Lv99 C: T_s 264.6s, s/kill 4.5
+- P (cap 5): 7.6h, A/B/C 3.3/2.5/1.8, min T_s mix 31.4s, top 23.4s, max s/kill 20.9
+  - Lv1 A: T_s 31.4s, s/kill 3.9
+  - Lv29 B: T_s 59.4s, s/kill 7.6
+  - Lv57 C: T_s 40.3s, s/kill 20.3
+  - Lv80 C: T_s 92.1s, s/kill 13.4
+  - Lv99 C: T_s 264.6s, s/kill 4.5

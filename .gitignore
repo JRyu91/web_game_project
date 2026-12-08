@@ -22,3 +22,15 @@ unity_client/.vs/
 unity_client/.idea/
 
 # ponytail: WebGL compressed build ships with field/ for the current Docker CI; use artifact storage when build history gets large.
+
+# 리뷰 산출물·레퍼런스(대용량, 외부 자료) — iCloud 개인 폴더/webgame 에 보관
+unity_review/stage*/
+unity_review/size/
+unity_review/scrum_state.*
+refs/
+zone_raw/
+Logs/
+*.bak*
+unity_client/.vscode/
+graphify-out/cache/
+graphify-out/.graphify_*

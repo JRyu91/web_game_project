@@ -1,17 +1,17 @@
-# Graph Report - web_game_project  (2026-10-29)
+# Graph Report - web_game_project  (2026-11-15)
 
 ## Corpus Check
-- 892 files · ~794,788 words
+- 891 files · ~794,751 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 6084 file(s) not represented in the graph (top: .meta 5925, .asset 28, .log 23)
 
 ## Summary
-- 5190 nodes · 9469 edges · 424 communities (273 shown, 151 thin omitted)
+- 5185 nodes · 9461 edges · 410 communities (265 shown, 145 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 439 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dc5b99e4`
+- Built from commit: `37cc5cb5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -30,7 +30,7 @@
 - SpriteRenderer
 - items.js
 - weapon_swap_v3.py
-- Sprite
+- ActorVisual
 - Terraform module: .
 - InvState
 - bake_weapon_dirs.py
@@ -85,10 +85,10 @@
 - com.unity.modules.imageconversion@1.0.0
 - make_b2.py
 - com.unity.modules.imgui@1.0.0
-- sim_r1.py
-- sim_r2.py
+- sim.py
+- build_layers
 - comp.py
-- zoneA_forest/_v3/compose_final.py
+- os
 - zoneC_lava/_v3/compose_final.py
 - com.unity.2d.tilemap@1.0.0
 - econ_sim.js
@@ -99,13 +99,13 @@
 - zoneC_lava/_v5/layers/manifest.json
 - _v6/layers/manifest.json
 - package.json
-- Run
+- 1bit.kr
 - _v7/compose_final.py
 - zoneC_lava/compose_final.py
 - gen_gamedata.py
 - sprites.js
-- .Build
-- sim.py
+- _v6/cave_bg.py
+- armor
 - selector
 - 팀 v6 브리프 — 베기 모션 고도화 (2026-10-02)
 - layer_demo.py
@@ -119,8 +119,8 @@
 - dependencies
 - weapon_v2 / dev1 — 몸 스프라이트를 "손잡이 쥔 자세"로 재생성 + 무기 오버레이
 - build_layers
-- _v5/cave_bg.py
-- Random
+- itemPower
+- 라운드2 수학자 검토 + 통합 세트 v2 (2026-10-05)
 - containers
 - com.unity.ext.nunit
 - STAGE 1 — 유니티 존 배선 (§8 E단계)
@@ -144,21 +144,17 @@
 - com.unity.modules.terrain@1.0.0
 - bake_player_scale.py
 - 2. 제안 (`proposed.txt`) — 값만 바꾸고 공식 구조는 그대로 둠
-- M2
+- Clip
 - 2단계 (2026-10-01) — attack_r2 + walk_r2 + idle, 42종, 221×189
 - render_r2b.py
 - devC/render_r3.py
-- devC/render_r3b.py
 - make_b2d.py
 - E안 — Unity 통합 (2026-10-07, PM)
 - male-preview-script-check.js
 - art_v4/junction.py
 - build
-- build
 - _v5/junction.py
-- build
-- Stage1Capture
-- .XpToLevel
+- .Run
 - B안 스펙 b1 (시니어 그래픽 디자이너, 2026-10-05, PixelLab 생성 0회·조회만)
 - B 수거 b4 (수석 개발자, 2026-10-05): 스크럼3 지적5 남 지팡이 K0a 사선 r3
 - make_c1d.py
@@ -166,24 +162,19 @@
 - C1 PixelLab 재감사 (2026-10-05, 조회·파일 조사만, 생성 0회)
 - build
 - test_google.js
-- .SetTod
 - 경제/성장 장기 시뮬 결과 (econ_sim.js)
 - 라운드3(최종) 수학자 보고서: v3 세트 (2026-10-05)
 - 라운드1 통계학자 보고서: 몬테카를로 (2026-10-05)
 - 라운드3 (최종) 통계학자 보고서 (2026-10-05)
 - Stage 3 기획자 검토 (무기 제외분) — 2026-09-26
-- Stage 1 개발 노트 (2026-09-25)
 - PM round4 최종 리뷰 (2/2회차) — `_c` 버전
 - A안 r2 수거 기록 (수석 개발자, 2026-10-05)
-- recolor_fx.py
-- fx_layer_proto.py
 - E안 에셋 MANIFEST (2026-10-07, 에셋 담당)
 - 파이프라인 progress (2026-10-07)
 - zoneB_ruins/layers/manifest.json
 - zoneB_ruins/_v3/layers/manifest.json
 - zoneB_ruins/_v4/layers/manifest.json
 - zoneB_ruins/_v5/layers/manifest.json
-- build
 - quiz-progress.js
 - s
 - sub_channels.yaml
@@ -192,7 +183,6 @@
 - 라운드2 통계학자 검토 (2026-10-05)
 - Stage 1 기획자 검토 (2026-09-25)
 - PM 최종 리뷰 (2026-09-30)
-- render_r4.py
 - A안 r1 수거 기록 (수석 개발자, 2026-10-05 22:0x)
 - r4 회귀 확인: fill_holes 60px 패스 (수석 개발자, 2026-10-05, PixelLab 0회)
 - B안 수거 b1 (수석 개발자, 2026-10-05)
@@ -205,7 +195,6 @@
 - SCRUM 1 (PM, 2026-10-02)
 - SCRUM 3 (PM, 2026-10-03)
 - accountSignup
-- skillbook_prices.py
 - 강화 계수·전투 밸런스 최종안 (2026-10-05)
 - Stage 3 무기 부착 기획자 검토 — 2026-09-26
 - round1 / devA — attack 전방 베기 재작업 (2026-09-30)
@@ -218,7 +207,6 @@
 - C6 디자이너 (2026-10-06) — 형 피드백 1~3
 - 무기 들기 수정 Round 7 (c_round dev, 2026-10-06)
 - D3 수거·합성 (수석 개발자, 2026-10-06) — 생성 0회, 스크립트 `make_d3.py [1..4]`
-- 무기 몸체 / 효과 레이어 분리 설계 (D안, 수석 개발자, 2026-10-06)
 - FINAL D안 — 무기 16종 몸체/효과 레이어 (2026-10-06, 수석 디자이너)
 - c2 변경 (수석 디자이너, scrum5 2사이클 1~7)
 - 스켈레톤 프로토타입 검토 — 여 K2/K3/K5 (수석 디자이너, 2026-10-03)
@@ -265,7 +253,6 @@
 - Lead Dev SCRUM-0: y 튐 원인 + 파이프라인 검토 (2026-10-02)
 - qa_diff_s3-6/diff.md
 - SCRUM 4 (PM, 2026-10-03, 단축)
-- .GradeOf
 - Service channel-1
 - Service channel-2
 - r4 최종 검증 (통계학자, 2026-10-05)
@@ -435,35 +422,35 @@
 ## Import Cycles
 - None detected.
 
-## Communities (424 total, 151 thin omitted)
+## Communities (410 total, 145 thin omitted)
 
 ### Community 0 - "pil"
-Cohesion: 0.02
-Nodes (23): bake(), body_bottom(), feet(), body_bottom(), feet(), body_bottom(), feet(), clean() (+15 more)
+Cohesion: 0.03
+Nodes (21): bake(), foot(), foot(), body_bottom(), feet(), clean(), hud(), comp() (+13 more)
 
 ### Community 1 - "numpy"
 Cohesion: 0.03
-Nodes (56): cave_bg(), prep(), fall_boost(), fall_sprite(), fbm(), ramp(), rgba(), strip_border() (+48 more)
+Nodes (69): cave_bg(), prep(), fall_boost(), fall_sprite(), fbm(), ramp(), rgba(), strip_border() (+61 more)
 
 ### Community 2 - "PlayerController"
-Cohesion: 0.04
-Nodes (25): CombatRegression, MonsterController, BreathInFlight, IdleFrame, IsBoss, IsDead, PlayerController, AttackMultiplier (+17 more)
+Cohesion: 0.03
+Nodes (45): SkillDef, SkillVisualClips, MonsterController, BreathInFlight, IdleFrame, IsBoss, IsDead, PlayerController (+37 more)
 
 ### Community 3 - "glob"
 Cohesion: 0.04
 Nodes (52): run(), cdeg(), clock_deg(), eye_metric(), face_asym(), head_crop(), hhmm(), judge() (+44 more)
 
 ### Community 4 - "unityengine"
-Cohesion: 0.06
-Nodes (24): Game.Data, Game.EditorTools, Game.Rendering, Game.Gameplay, Game.Network, WorldConfig, PixelImport, SmokeTest (+16 more)
+Cohesion: 0.07
+Nodes (18): Game.Data, Game.EditorTools, Game.Rendering, Game.Gameplay, Game.Network, WorldConfig, PixelImport, SmokeTest (+10 more)
 
 ### Community 5 - "json"
-Cohesion: 0.03
-Nodes (23): compose(), export_layers(), grade(), gradient(), clip_name(), run(), slice_sheet(), main() (+15 more)
+Cohesion: 0.04
+Nodes (11): main(), save(), body_bottom(), feet(), angles(), clock(), sheet(), run() (+3 more)
 
 ### Community 6 - "GameUI"
 Cohesion: 0.07
-Nodes (5): GameUI, Online, Sel, InvReq, SpawnMsg
+Nodes (4): GameUI, Online, Sel, InvReq
 
 ### Community 7 - "game.js"
 Cohesion: 0.06
@@ -474,52 +461,52 @@ Cohesion: 0.05
 Nodes (39): BotMsg, ChatInMsg, ChatOutMsg, ClosedMsg, DisassembleManyReq, DrainMsg, EquipMsg, EquipWeaponMsg (+31 more)
 
 ### Community 9 - "bake_male_paperdoll.py"
-Cohesion: 0.09
-Nodes (42): clips(), pick(), build(), clear_body_hair(), clear_helmet_hair(), family_tier(), native_ownership(), registered_parts() (+34 more)
+Cohesion: 0.14
+Nodes (31): clips(), pick(), build(), clear_body_hair(), clear_helmet_hair(), family_tier(), native_ownership(), registered_parts() (+23 more)
 
 ### Community 10 - "math"
-Cohesion: 0.04
-Nodes (30): cave_bg(), fall_boost(), fall_sprite(), fbm(), ramp(), rgba(), vnoise(), press() (+22 more)
+Cohesion: 0.05
+Nodes (23): press(), hilt_point(), redraw_at(), redraw(), axis(), clock(), gmask(), sheet() (+15 more)
 
 ### Community 11 - "SpriteRenderer"
-Cohesion: 0.08
-Nodes (22): Atlas, EquipmentRegression, FemaleAssets, MaleAssets, MaleExample, MaleExampleFile, MaleManifest, SaveData (+14 more)
+Cohesion: 0.09
+Nodes (20): Atlas, EquipmentRegression, FemaleAssets, MaleAssets, MaleExample, MaleExampleFile, MaleManifest, ClipDef (+12 more)
 
 ### Community 12 - "items.js"
 Cohesion: 0.08
 Nodes (59): A_ZONE_BOOST(), addExp(), addItem(), admin(), allocateAuto(), allocateStat(), appearance(), applyDropPolicy() (+51 more)
 
 ### Community 13 - "weapon_swap_v3.py"
-Cohesion: 0.05
-Nodes (29): bake(), drop_specks(), erode(), fill_holes(), fit_axis(), green_mask(), grey_band(), novel_mask() (+21 more)
+Cohesion: 0.04
+Nodes (33): bake(), drop_specks(), erode(), fill_holes(), fit_axis(), green_mask(), grey_band(), novel_mask() (+25 more)
 
-### Community 14 - "Sprite"
-Cohesion: 0.07
-Nodes (16): ProjectileRegression, StaffProjectile, CoreCanvas, Finished, ActorScale, C, Player, PlayerRoot (+8 more)
+### Community 14 - "ActorVisual"
+Cohesion: 0.13
+Nodes (8): ProjectileRegression, StaffProjectile, CoreCanvas, Finished, ActorVisual, BodyX, HalfWidth, SpriteBBox
 
 ### Community 15 - "Terraform module: ."
-Cohesion: 0.07
-Nodes (41): Terraform module: ., google_artifact_registry_project_config.config, google_artifact_registry_repository.images, google_compute_firewall.allow_internal_icmp, google_compute_firewall.allow_lb_healthcheck, google_compute_firewall.allow_ssh_from_iap, google_compute_global_address.global_ip, google_compute_global_address.ip (+33 more)
+Cohesion: 0.08
+Nodes (37): Terraform module: ., google_artifact_registry_project_config.config, google_artifact_registry_repository.images, google_compute_firewall.allow_internal_icmp, google_compute_firewall.allow_lb_healthcheck, google_compute_firewall.allow_ssh_from_iap, google_compute_global_address.global_ip, google_compute_global_address.ip (+29 more)
 
 ### Community 16 - "InvState"
-Cohesion: 0.09
-Nodes (14): BalancePlaytest, DropRegression, InputRegression, Envelope, SaveRegression, InvCost, InvDrop, InvEnh (+6 more)
+Cohesion: 0.10
+Nodes (11): BalancePlaytest, DropRegression, InputRegression, InvCost, InvDrop, InvEnh, InvEquip, InvItem (+3 more)
 
 ### Community 17 - "bake_weapon_dirs.py"
 Cohesion: 0.05
 Nodes (28): bake(), bk(), depth(), hidden(), pommel(), bake(), down(), factor() (+20 more)
 
 ### Community 18 - "SkillFeedback"
-Cohesion: 0.08
-Nodes (14): SkillDef, SkillVisualClips, Drop, WorldDropFeedback, PendingUid, VisibleCount, CameraShake, HitFx (+6 more)
+Cohesion: 0.10
+Nodes (9): Drop, WorldDropFeedback, PendingUid, VisibleCount, BodySkeleton, IsReady, CameraShake, HitFx (+1 more)
 
 ### Community 19 - "containers"
 Cohesion: 0.05
 Nodes (47): cloud.google.com/backend-config, cloud.google.com/neg, env, image, livenessProbe, name, ports, readinessProbe (+39 more)
 
 ### Community 21 - "GearAttachment"
-Cohesion: 0.07
-Nodes (15): Fx, GearAttachment, HandSlot, Muzzle, Hand, ReplacementWearFile, TipEntry, TipFile (+7 more)
+Cohesion: 0.06
+Nodes (21): Fx, GearAttachment, HandSlot, Muzzle, Hand, ReplacementWearFile, TipEntry, TipFile (+13 more)
 
 ### Community 22 - "com.unity.2d.common@12.0.4"
 Cohesion: 0.05
@@ -530,8 +517,8 @@ Cohesion: 0.08
 Nodes (22): render_shadows(), rim(), blank(), bulb_center(), check_seams(), compose(), grade(), haze() (+14 more)
 
 ### Community 24 - "GameManager"
-Cohesion: 0.10
-Nodes (5): BrowserSession, GameManager, SpawnRegistration, RosterEntry, ActorNameplate
+Cohesion: 0.07
+Nodes (11): Envelope, SaveRegression, BrowserSession, GameManager, SpawnRegistration, SavePreferences, SpawnMsg, TransferMsg (+3 more)
 
 ### Community 25 - "weapon_swap_v3_before.py"
 Cohesion: 0.08
@@ -558,24 +545,24 @@ Cohesion: 0.09
 Nodes (22): blank(), bulb_center(), check_seams(), compose(), grade(), haze(), load(), make_clouds() (+14 more)
 
 ### Community 31 - "MonsterSpawner"
-Cohesion: 0.08
-Nodes (18): NightQA, MonsterSpawner, Alive, Boss, CurZone, MapMonsterCap, RegularAlive, PoolCfg (+10 more)
+Cohesion: 0.09
+Nodes (13): 1. 문제점 분류 (A~D안 잔여 19건), 2. E안 — Unity 통합 (`unity_review/stage3/team_v6/e_round/`), 3. F안 — 베타 준비 (`unity_review/stage3/team_v6/f_round/`, 지시서 `BRIEF_f.md`), 오늘 완료된 작업, NightQA, MonsterSpawner, Alive, Boss (+5 more)
 
 ### Community 32 - "core.js"
-Cohesion: 0.07
-Nodes (27): API, clamp(), gainExp(), GRADE_NAMES, GRADE_TINTS, itemPower(), mobExpMult(), MONSTER_KEYS (+19 more)
+Cohesion: 0.08
+Nodes (20): API, gainExp(), GRADE_NAMES, GRADE_TINTS, mobExpMult(), MONSTER_KEYS, monsterExp(), monsterGold() (+12 more)
 
 ### Community 33 - "c5_bodyloss.py"
-Cohesion: 0.08
-Nodes (18): analyse(), blade_stages(), body(), normed(), runsh(), to_out(), to_out_rgb(), 가정한 포맷 (designer/skeleton_keys_staff.json) (+10 more)
+Cohesion: 0.10
+Nodes (17): analyse(), blade_stages(), body(), normed(), runsh(), to_out(), to_out_rgb(), 가정한 포맷 (designer/skeleton_keys_staff.json) (+9 more)
 
 ### Community 34 - "healthCheck"
 Cohesion: 0.06
 Nodes (35): ingress.gcp.kubernetes.io/pre-shared-cert, kubernetes.io/ingress.allow-http, kubernetes.io/ingress.class, kubernetes.io/ingress.global-static-ip-name, apiVersion, kind, metadata, spec (+27 more)
 
 ### Community 35 - "model.py"
-Cohesion: 0.09
-Nodes (15): fixed_atk(), max_hp(), mit(), Model, proposed(), atk_new(), rnd(), xp_to() (+7 more)
+Cohesion: 0.06
+Nodes (17): fixed_atk(), max_hp(), mit(), Model, proposed(), atk_new(), rnd(), xp_to() (+9 more)
 
 ### Community 36 - "containers"
 Cohesion: 0.06
@@ -618,8 +605,8 @@ Cohesion: 0.12
 Nodes (19): blank(), bulb_center(), check_seams(), compose(), grade(), haze(), load(), make_clouds() (+11 more)
 
 ### Community 46 - "createUnityInstance"
-Cohesion: 0.09
-Nodes (24): field — 횡스크롤 협력 방치형, 규칙, 서버 (완료), 튜닝 메모, 파일, createUnityInstance(), b(), d() (+16 more)
+Cohesion: 0.23
+Nodes (12): createUnityInstance(), b(), d(), e(), h(), m(), p(), t() (+4 more)
 
 ### Community 47 - "server.js"
 Cohesion: 0.08
@@ -638,8 +625,8 @@ Cohesion: 0.11
 Nodes (12): actor(), build(), free(), place(), composite(), contact_shadow(), emissive(), grade() (+4 more)
 
 ### Community 51 - "zoneA_forest/compose_final.py"
-Cohesion: 0.11
-Nodes (14): build_layers(), free(), haze(), midify(), place(), compose(), export_layers(), grade() (+6 more)
+Cohesion: 0.18
+Nodes (7): compose(), export_layers(), grade(), gradient(), _neg(), Shadows2, wpaste()
 
 ### Community 52 - "zoneC_lava/_v5/compose_final.py"
 Cohesion: 0.11
@@ -674,8 +661,8 @@ Cohesion: 0.09
 Nodes (22): actor_outline, alpha, color, note, px, recommend, character_grading, a (+14 more)
 
 ### Community 60 - "ZoneController"
-Cohesion: 0.13
-Nodes (10): Ember, GradeEntry, Man, ManLayer, ZoneController, CamX, Current, Now (+2 more)
+Cohesion: 0.05
+Nodes (27): Stage1Capture, ActorScale, C, Player, PlayerRoot, WeaponRoot, Cfg, Ember (+19 more)
 
 ### Community 61 - "C/manifest.json"
 Cohesion: 0.09
@@ -702,28 +689,28 @@ Cohesion: 0.10
 Nodes (21): dependencies, depth, source, version, dependencies, depth, source, version (+13 more)
 
 ### Community 67 - "make_b2.py"
-Cohesion: 0.15
-Nodes (15): hud(), clean(), drop4(), fill_enh(), fill_eq(), fill_inv(), nine(), put() (+7 more)
+Cohesion: 0.16
+Nodes (13): clean(), drop4(), fill_enh(), fill_eq(), fill_inv(), nine(), put(), ring() (+5 more)
 
 ### Community 68 - "com.unity.modules.imgui@1.0.0"
 Cohesion: 0.11
 Nodes (20): com.unity.modules.hierarchycore, dependencies, depth, source, version, dependencies, depth, source (+12 more)
 
-### Community 69 - "sim_r1.py"
-Cohesion: 0.13
-Nodes (6): batch(), mit(), q(), Run, summary(), xp_to()
+### Community 69 - "sim.py"
+Cohesion: 0.05
+Nodes (17): row(), batch(), mit(), q(), batch(), mit(), q(), Run (+9 more)
 
-### Community 70 - "sim_r2.py"
-Cohesion: 0.13
-Nodes (6): batch(), mit(), q(), Run, summary(), xp_to()
+### Community 70 - "build_layers"
+Cohesion: 0.06
+Nodes (18): build_layers(), free(), haze(), midify(), place(), load(), periodic_noise(), build_layers() (+10 more)
 
 ### Community 71 - "comp.py"
 Cohesion: 0.18
 Nodes (12): clip_frames(), render(), gif(), hand0(), render(), comp(), down(), frames() (+4 more)
 
-### Community 72 - "zoneA_forest/_v3/compose_final.py"
-Cohesion: 0.17
-Nodes (13): build_layers(), free(), haze(), midify(), place(), compose(), export_layers(), grade() (+5 more)
+### Community 72 - "os"
+Cohesion: 0.04
+Nodes (28): compose(), export_layers(), grade(), gradient(), _neg(), wpaste(), clip_name(), run() (+20 more)
 
 ### Community 73 - "zoneC_lava/_v3/compose_final.py"
 Cohesion: 0.16
@@ -738,11 +725,11 @@ Cohesion: 0.15
 Nodes (14): armCls(), armLv(), BANDS, BOOKS, csv, curve(), kph(), MILESTONES (+6 more)
 
 ### Community 76 - "기획 스펙 — Stage 3 캐릭터 모션 손질"
-Cohesion: 0.11
-Nodes (17): 0. 클립 현황 (main_m 실측), 1-1. FrameAnimator 확장 (계획 ②), 1-2. 테이블 (main_m, 제안값), 1. 프레임 솎기 + 프레임별 지속시간, 2. 히트스톱 (계획 ③), 3-1. 방식 — 프레임별 손 좌표·각도 테이블, 3-2. 그리는 순서, 3-3. 크기 (+9 more)
+Cohesion: 0.12
+Nodes (16): 0. 클립 현황 (main_m 실측), 1-1. FrameAnimator 확장 (계획 ②), 1-2. 테이블 (main_m, 제안값), 1. 프레임 솎기 + 프레임별 지속시간, 2. 히트스톱 (계획 ③), 3-1. 방식 — 프레임별 손 좌표·각도 테이블, 3-2. 그리는 순서, 3-3. 크기 (+8 more)
 
 ### Community 77 - "make_c6d.py"
-Cohesion: 0.15
+Cohesion: 0.21
 Nodes (9): logo(), npcs(), screen(), text(), clean(), kerr(), proc(), tight() (+1 more)
 
 ### Community 78 - "zoneC_lava/_v3/layers/manifest.json"
@@ -765,17 +752,17 @@ Nodes (16): character_grading, a, br, sat, tint, grading_note, ground_line_y, he
 Cohesion: 0.13
 Nodes (16): dependencies, pg@^8.23.0, redis@^4.7.1, ws@^8.18.0, description, engines, node, main (+8 more)
 
-### Community 83 - "Run"
-Cohesion: 0.13
-Nodes (3): mit(), Run, xp_to()
+### Community 83 - "1bit.kr"
+Cohesion: 0.14
+Nodes (12): field — 횡스크롤 협력 방치형, 규칙, 서버 (완료), 튜닝 메모, 파일, 1bit.kr, 구성, 로컬 실행 (+4 more)
 
 ### Community 84 - "_v7/compose_final.py"
-Cohesion: 0.18
-Nodes (7): actor(), composite(), contact_shadow(), emissive(), grade(), is_lava(), light_match()
+Cohesion: 0.11
+Nodes (12): actor(), build(), free(), place(), composite(), contact_shadow(), emissive(), grade() (+4 more)
 
 ### Community 85 - "zoneC_lava/compose_final.py"
-Cohesion: 0.18
-Nodes (7): actor(), composite(), contact_shadow(), emissive(), grade(), is_lava(), light_match()
+Cohesion: 0.11
+Nodes (12): actor(), build(), free(), place(), composite(), contact_shadow(), emissive(), grade() (+4 more)
 
 ### Community 86 - "gen_gamedata.py"
 Cohesion: 0.17
@@ -785,13 +772,13 @@ Nodes (7): build_gear_line(), copy_gear_sprites(), csstr(), gen_cs(), lerp_log_t
 Cohesion: 0.17
 Nodes (13): BG_KEYS, dims(), drawSprite(), drawWeapon(), FX_KEYS, GEAR_NAME, helmetSprite(), _img (+5 more)
 
-### Community 88 - ".Build"
-Cohesion: 0.13
-Nodes (11): SceneBuilder, 0. 전역 규칙 (Stage 1·2 공통, 먼저 처리), 2-1. 측정 (walk/frame_00 불투명 bbox, 원본 px), 2-2. 판단, 2-3. 제안 규칙 — **정수 배율만 사용**, 2-4. 히트박스 / 사거리 영향, 2-5. 존 매핑, STAGE 2 — 몬스터 표시 스케일 (+3 more)
+### Community 88 - "_v6/cave_bg.py"
+Cohesion: 0.27
+Nodes (9): cave_bg(), prep(), fall_boost(), fall_sprite(), fbm(), ramp(), rgba(), strip_border() (+1 more)
 
-### Community 89 - "sim.py"
-Cohesion: 0.20
-Nodes (4): row(), batch(), q(), summary()
+### Community 89 - "armor"
+Cohesion: 0.33
+Nodes (9): armor(), transform(), Canvas, curved_horns(), feathers(), helmet(), mix(), rgba() (+1 more)
 
 ### Community 90 - "selector"
 Cohesion: 0.15
@@ -806,20 +793,20 @@ Cohesion: 0.21
 Nodes (8): attack_track(), auto_front_hand(), compose(), frames(), nearest(), render(), transplant_fist(), weapon_sprite()
 
 ### Community 93 - "sprsheet.js"
-Cohesion: 0.19
-Nodes (4): FPS, Clip, fromLayout(), load()
+Cohesion: 0.31
+Nodes (3): FPS, fromLayout(), load()
 
 ### Community 95 - "F안 서버 API (권위 서버: 드랍·인벤·장착·상점·강화) — 2026-10-07"
-Cohesion: 0.20
-Nodes (13): buy(), potionPrice(), sell(), state(), F안 서버 API (권위 서버: 드랍·인벤·장착·상점·강화) — 2026-10-07, Postgres 없을 때 (로컬), 보스 소환 카운트 (서버 권위), 에러 코드 (+5 more)
+Cohesion: 0.15
+Nodes (14): buy(), potionPrice(), sell(), state(), EnhanceResult, F안 서버 API (권위 서버: 드랍·인벤·장착·상점·강화) — 2026-10-07, Postgres 없을 때 (로컬), 보스 소환 카운트 (서버 권위) (+6 more)
 
 ### Community 97 - "test_operational.js"
 Cohesion: 0.20
 Nodes (11): connect(), db, join(), pause(), pw, redis, request(), sockets (+3 more)
 
 ### Community 98 - "Handoff — Unity 통합(E안) + 베타 준비(F안), Codex 인계용 (개인 프로젝트)"
-Cohesion: 0.14
-Nodes (13): 1. 문제점 분류 (A~D안 잔여 19건), 2. E안 — Unity 통합 (`unity_review/stage3/team_v6/e_round/`), 3. F안 — 베타 준비 (`unity_review/stage3/team_v6/f_round/`, 지시서 `BRIEF_f.md`), Codex가 반드시 알아야 할 형 선호 (Claude 메모리 → 여기로 이관), Codex용 사본, Handoff — Unity 통합(E안) + 베타 준비(F안), Codex 인계용 (개인 프로젝트), Suggested skills, 검증 방법 (Codex 재현용) (+5 more)
+Cohesion: 0.20
+Nodes (9): Codex가 반드시 알아야 할 형 선호 (Claude 메모리 → 여기로 이관), Codex용 사본, Handoff — Unity 통합(E안) + 베타 준비(F안), Codex 인계용 (개인 프로젝트), Suggested skills, 검증 방법 (Codex 재현용), 다음 세션에서 할 일, 주의, 참고 문서 (재요청 불필요) (+1 more)
 
 ### Community 99 - "Packages/manifest.json"
 Cohesion: 0.14
@@ -834,16 +821,16 @@ Cohesion: 0.14
 Nodes (13): 42종 · 전 클립 확장 비용, PixelLab ID, PixelLab (추가), v2 (코디네이터 피드백 반영), weapon_v2 / dev1 — 몸 스프라이트를 "손잡이 쥔 자세"로 재생성 + 무기 오버레이, 결과물, 결과물 (_v2), 자기 평가 (v2) (+5 more)
 
 ### Community 102 - "build_layers"
-Cohesion: 0.18
-Nodes (9): build_layers(), free(), haze(), midify(), place(), load(), _neg(), periodic_noise() (+1 more)
+Cohesion: 0.15
+Nodes (13): build_layers(), free(), haze(), midify(), place(), compose(), export_layers(), grade() (+5 more)
 
-### Community 103 - "_v5/cave_bg.py"
-Cohesion: 0.27
-Nodes (9): cave_bg(), prep(), fall_boost(), fall_sprite(), fbm(), ramp(), rgba(), strip_border() (+1 more)
+### Community 103 - "itemPower"
+Cohesion: 0.33
+Nodes (7): clamp(), itemPower(), newId(), newSave(), playerStats(), rollItem(), starterWeapon()
 
-### Community 104 - "Random"
-Cohesion: 0.22
-Nodes (4): Balance, CombatMath, EnhanceResult, GainResult
+### Community 104 - "라운드2 수학자 검토 + 통합 세트 v2 (2026-10-05)"
+Cohesion: 0.33
+Nodes (5): 2. 통합 세트 v2 (`r2_set.json`), 3. v2 해석 결과 (`r2_checks.txt`), 4. 강화석 드랍률 해석 목표, 5. 통계학자 요청, 라운드2 수학자 검토 + 통합 세트 v2 (2026-10-05)
 
 ### Community 105 - "containers"
 Cohesion: 0.15
@@ -854,8 +841,8 @@ Cohesion: 0.15
 Nodes (13): com.unity.ext.nunit, dependencies, depth, source, version, dependencies, depth, source (+5 more)
 
 ### Community 107 - "STAGE 1 — 유니티 존 배선 (§8 E단계)"
-Cohesion: 0.15
-Nodes (13): 1-10. 존 전환 A/B/C, 1-11. 합격 기준 (기획자가 스크린샷으로 확인), 1-12. 개발자 제출물 (`unity_review/stage1/`), 1-1. 에셋 이동, 1-2. 레이어 배치 (sortingOrder는 manifest 그대로), 1-3. 패럴랙스 + 무한 가로 루프, 1-4. 시간대 적용 (SpriteRenderer.color), 1-5. 하늘 (+5 more)
+Cohesion: 0.08
+Nodes (24): SceneBuilder, 0. 전역 규칙 (Stage 1·2 공통, 먼저 처리), 1-10. 존 전환 A/B/C, 1-11. 합격 기준 (기획자가 스크린샷으로 확인), 1-12. 개발자 제출물 (`unity_review/stage1/`), 1-1. 에셋 이동, 1-2. 레이어 배치 (sortingOrder는 manifest 그대로), 1-3. 패럴랙스 + 무한 가로 루프 (+16 more)
 
 ### Community 108 - "round1/devB/pipeline/walk_r1.py"
 Cohesion: 0.26
@@ -891,7 +878,7 @@ Nodes (11): 0-1. 기존 아트 스타일 실측 (unity_client/Assets/Resources/S
 
 ### Community 116 - "make_c4d.py"
 Cohesion: 0.20
-Nodes (6): win(), gear(), icon(), menubar(), panel(), slot()
+Nodes (6): window(), gear(), icon(), menubar(), panel(), slot()
 
 ### Community 117 - "make_fx.py"
 Cohesion: 0.42
@@ -906,8 +893,8 @@ Cohesion: 0.17
 Nodes (11): 42종 확장 방식, v2 산출물, v2 자체 비판, v2 (코디네이터 피드백 반영, 2026-09-30) — 산출물은 `*_v2.*`, weapon_v2 / dev3 — PixelLab이 무기를 직접 그린 애니메이션 + 칼날 교체 (2026-09-30), 결론, 산출물, 작업량 추정 (+3 more)
 
 ### Community 120 - "zoneC_lava/_v4/compose_final.py"
-Cohesion: 0.24
-Nodes (4): composite(), emissive(), grade(), is_lava()
+Cohesion: 0.13
+Nodes (8): build(), free(), place(), composite(), emissive(), grade(), is_lava(), pnoise()
 
 ### Community 121 - "build"
 Cohesion: 0.25
@@ -949,13 +936,9 @@ Nodes (9): baked_bottom(), body_bottom(), feet(), length(), mopen(), old(), rd()
 Cohesion: 0.24
 Nodes (9): baked_bottom(), body_bottom(), feet(), length(), mopen(), old(), rd(), run() (+1 more)
 
-### Community 132 - "devC/render_r3b.py"
-Cohesion: 0.24
-Nodes (9): baked_bottom(), body_bottom(), feet(), length(), mopen(), old(), rd(), run() (+1 more)
-
 ### Community 133 - "make_b2d.py"
-Cohesion: 0.25
-Nodes (7): bar(), bar_frame(), nine(), num(), screen(), summon(), hud_bar()
+Cohesion: 0.24
+Nodes (8): bar(), bar_frame(), nine(), num(), screen(), summon(), win(), hud_bar()
 
 ### Community 134 - "E안 — Unity 통합 (2026-10-07, PM)"
 Cohesion: 0.18
@@ -973,21 +956,13 @@ Nodes (3): ao(), contact(), Shadows
 Cohesion: 0.24
 Nodes (4): build(), free(), place(), grade()
 
-### Community 138 - "build"
-Cohesion: 0.22
-Nodes (5): build(), free(), place(), pnoise(), rubble()
-
 ### Community 139 - "_v5/junction.py"
 Cohesion: 0.22
 Nodes (3): ao(), contact(), Shadows
 
-### Community 140 - "build"
-Cohesion: 0.22
-Nodes (5): build(), free(), place(), pnoise(), rubble()
-
-### Community 142 - ".XpToLevel"
-Cohesion: 0.31
-Nodes (5): GameData, GearDef, MonsterDef, WeaponDef, 수치 출처
+### Community 142 - ".Run"
+Cohesion: 0.12
+Nodes (9): Balance, CombatMath, GainResult, GameData, GearDef, MonsterDef, WeaponDef, CombatRegression (+1 more)
 
 ### Community 143 - "B안 스펙 b1 (시니어 그래픽 디자이너, 2026-10-05, PixelLab 생성 0회·조회만)"
 Cohesion: 0.20
@@ -1002,7 +977,7 @@ Cohesion: 0.38
 Nodes (8): badge(), beam(), drop(), glow(), hud(), scene(), star7(), txt()
 
 ### Community 146 - "make_c2d.py"
-Cohesion: 0.33
+Cohesion: 0.27
 Nodes (8): beam(), drop(), hud(), outline(), ring(), scene(), dnum(), lvbadge()
 
 ### Community 147 - "C1 PixelLab 재감사 (2026-10-05, 조회·파일 조사만, 생성 0회)"
@@ -1016,10 +991,6 @@ Nodes (4): build(), free(), place(), grade()
 ### Community 149 - "test_google.js"
 Cohesion: 0.31
 Nodes (6): b64(), child, cookies(), get(), start(), tokenServer
-
-### Community 150 - ".SetTod"
-Cohesion: 0.22
-Nodes (4): Tod, Dawn, Day, Night
 
 ### Community 151 - "경제/성장 장기 시뮬 결과 (econ_sim.js)"
 Cohesion: 0.22
@@ -1041,10 +1012,6 @@ Nodes (8): 0. r3에서 바뀐 sim 가정, 1. 진행·사망·보스 장비 (v3, 
 Cohesion: 0.22
 Nodes (8): (A) 몬스터 피격 무적 1.0초 > 공격 간격 0.667초 → 두 번째 타격마다 헛방, (B) 시체 ≤1초는 사망 시점부터인가, 쓰러짐 이후인가, Must-fix (개발자, 무기 단계 전), Stage 3 기획자 검토 (무기 제외분) — 2026-09-26, USER_DECISION, 개발자 질문에 대한 기획 결정 (사용자 결정 불필요), 다음(무기 단계에서), 판정
 
-### Community 156 - "Stage 1 개발 노트 (2026-09-25)"
-Cohesion: 0.22
-Nodes (8): fps, Stage 1 개발 노트 (2026-09-25), 갱신 (사용자 결정 반영), 결정 기록: 컬러 스페이스 Gamma (2026-09-25, 기획 찬성), 맵 경계, 미리보기와 다른 점, 측정값, 패럴랙스 측정 (parallax.tsv, 카메라 400px 이동 시 실제 배치 좌표로 측정)
-
 ### Community 157 - "PM round4 최종 리뷰 (2/2회차) — `_c` 버전"
 Cohesion: 0.22
 Nodes (8): PM round4 최종 리뷰 (2/2회차) — `_c` 버전, 남 — 프레임 근거, 남녀 일관성, 백로그 (우선순위), 보여줄 파일 (6개), 사용자가 보게 될 것 (솔직하게), 여 — 프레임 근거, 판정
@@ -1052,14 +1019,6 @@ Nodes (8): PM round4 최종 리뷰 (2/2회차) — `_c` 버전, 남 — 프레�
 ### Community 158 - "A안 r2 수거 기록 (수석 개발자, 2026-10-05)"
 Cohesion: 0.22
 Nodes (8): 0. 다운로드 완료 (raw_r2/): a1_m_staff_0~2, stones_0~3(128²), destroyfx(256×128), t19_attack2_0~8, 1. 남 지팡이 K0a — 완료, 2. L100 shift_px muzzle 반영 — 완료, 3. 에셋·t19 — 완료 (스크립트 assets_r2/post_r2.py, a4_t19_breath_alt.py), 4. 통합 시트 — 완료, 5. 잔액 (get_balance 22:2x), 6. 셀프 검토, A안 r2 수거 기록 (수석 개발자, 2026-10-05)
-
-### Community 159 - "recolor_fx.py"
-Cohesion: 0.22
-Nodes (3): alpha(), frames(), ramp()
-
-### Community 160 - "fx_layer_proto.py"
-Cohesion: 0.33
-Nodes (5): dirs(), gif(), loop(), main(), split()
 
 ### Community 161 - "E안 에셋 MANIFEST (2026-10-07, 에셋 담당)"
 Cohesion: 0.22
@@ -1084,10 +1043,6 @@ Nodes (7): ground_y_from_top, height, layers, note, pixels_per_unit, width, zone
 ### Community 166 - "zoneB_ruins/_v5/layers/manifest.json"
 Cohesion: 0.25
 Nodes (7): ground_y_from_top, height, layers, note, pixels_per_unit, width, zone
-
-### Community 167 - "build"
-Cohesion: 0.29
-Nodes (4): build(), free(), place(), pnoise()
 
 ### Community 168 - "quiz-progress.js"
 Cohesion: 0.32
@@ -1216,10 +1171,6 @@ Nodes (6): 무기 들기 수정 Round 7 (c_round dev, 2026-10-06), 변경, 산�
 ### Community 201 - "D3 수거·합성 (수석 개발자, 2026-10-06) — 생성 0회, 스크립트 `make_d3.py [1..4]`"
 Cohesion: 0.29
 Nodes (6): 1. 애니 수거, 2. 무기 16종 효과, 3. 8방향 굽기, 4. 시트, D3 수거·합성 (수석 개발자, 2026-10-06) — 생성 0회, 스크립트 `make_d3.py [1..4]`, 관찰(의견)
-
-### Community 202 - "무기 몸체 / 효과 레이어 분리 설계 (D안, 수석 개발자, 2026-10-06)"
-Cohesion: 0.29
-Nodes (6): 2. 효과 레이어 방식 비교, 3. 데이터 포맷, 5. 프로토타입 (`fx_layer_proto.py`, L050_뇌명검, m_sword_skel), `Config/weapon_fx.json`, 무기 몸체 / 효과 레이어 분리 설계 (D안, 수석 개발자, 2026-10-06), 파일 규칙
 
 ### Community 203 - "FINAL D안 — 무기 16종 몸체/효과 레이어 (2026-10-06, 수석 디자이너)"
 Cohesion: 0.29
@@ -1437,6 +1388,10 @@ Nodes (3): 스크럼 3 (2026-10-05, PM 주도), 지적 → 수정 (Round 4, 마�
 Cohesion: 0.50
 Nodes (3): B4 디자이너 판정 (2026-10-05, 생성 0회, b4_sheet_3x 전후 + b4_screen_2x + 1x 크롭으로 직접 확인), scrum3 지적 반영, 남은 문제
 
+### Community 259 - "make_b4d.py"
+Cohesion: 0.50
+Nodes (3): drop4(), hud(), sparkle()
+
 ### Community 260 - "B안 제출 b2 (수석 개발자, 2026-10-05) — spec_b1 나머지 전부, 대기·수거는 메인"
 Cohesion: 0.50
 Nodes (3): B안 제출 b2 (수석 개발자, 2026-10-05) — spec_b1 나머지 전부, 대기·수거는 메인, k 문제 대응 근거 (collect_b1), 비용
@@ -1532,22 +1487,22 @@ Nodes (3): [designer s3 2026-10-03] 수석 디자이너 수작업 키 (PixelLab 
 ## Knowledge Gaps
 - **84 isolated node(s):** `MaleAssets`, `FemaleAssets`, `Online`, `Sel`, `Walk` (+79 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 2441 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **151 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **145 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PlayerController` connect `PlayerController` to `unityengine`, `GameUI`, `NetworkClient`, `Random`, `SpriteRenderer`, `Sprite`, `.XpToLevel`, `InvState`, `SkillFeedback`, `Stage3Capture`, `GearAttachment`, `GameManager`, `MonsterSpawner`?**
-  _High betweenness centrality (0.072) - this node is a cross-community bridge._
+- **Why does `PlayerController` connect `PlayerController` to `unityengine`, `GameUI`, `NetworkClient`, `math`, `SpriteRenderer`, `.Run`, `ActorVisual`, `InvState`, `SkillFeedback`, `Stage3Capture`, `GearAttachment`, `GameManager`, `ZoneController`?**
+  _High betweenness centrality (0.067) - this node is a cross-community bridge._
 - **What connects `MaleAssets`, `FemaleAssets`, `Online` to the rest of the system?**
   _84 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `pil` be split into smaller, more focused modules?**
-  _Cohesion score 0.023323192814718237 - nodes in this community are weakly interconnected._
-- **Why does `원칙` connect `F안 서버 API (권위 서버: 드랍·인벤·장착·상점·강화) — 2026-10-07` to `Random`?**
-  _High betweenness centrality (0.064) - this node is a cross-community bridge._
+  _Cohesion score 0.02588042588042588 - nodes in this community are weakly interconnected._
+- **Why does `state()` connect `F안 서버 API (권위 서버: 드랍·인벤·장착·상점·강화) — 2026-10-07` to `test_channels.js`?**
+  _High betweenness centrality (0.053) - this node is a cross-community bridge._
 - **Should `numpy` be split into smaller, more focused modules?**
-  _Cohesion score 0.03185988323603003 - nodes in this community are weakly interconnected._
-- **Why does `MonsterController` connect `PlayerController` to `unityengine`, `Random`, `SpriteRenderer`, `Sprite`, `.XpToLevel`, `InvState`, `SkillFeedback`, `Stage3Capture`, `GameManager`, `.Build`, `MonsterSpawner`?**
-  _High betweenness centrality (0.060) - this node is a cross-community bridge._
+  _Cohesion score 0.030212708305107708 - nodes in this community are weakly interconnected._
 - **Should `PlayerController` be split into smaller, more focused modules?**
-  _Cohesion score 0.043786777431637246 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.032387045181927226 - nodes in this community are weakly interconnected._
+- **Should `glob` be split into smaller, more focused modules?**
+  _Cohesion score 0.042522694696607743 - nodes in this community are weakly interconnected._

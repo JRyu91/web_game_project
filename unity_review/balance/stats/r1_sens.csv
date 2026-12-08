@@ -1,0 +1,12 @@
+case,lv_at_28h,deaths_per_h,weapon_tier_idx
+baseline,29.0,182.4,2.0
+mon_atk x0.5,32.0,95.1,2.0
+mon_hp x0.5,40.0,142.6,2.0
+xp_curve x0.5,41.0,147.5,2.0
+HP_PER_LV 16->32,32.0,106.1,2.5
+gear_def x2,29.5,161.5,2.0
+drop_rate x2,29.0,181.6,2.0
+attackers 2->1,32.0,95.1,2.0
+stone_rate x2,29.0,182.4,2.0
+weapon kind lock,37.0,159.3,4.0
+rule greedy,29.0,182.4,2.0
